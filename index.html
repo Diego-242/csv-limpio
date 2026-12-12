@@ -4,13 +4,25 @@
 <meta name="description" content="Limpia archivos CSV en el navegador, revisa la vista previa y exporta el resultado.">
 <title>CSV Limpio · Limpieza de datos</title><link rel="stylesheet" href="estilos.css"><script type="module" src="app.mjs"></script>
 </head><body>
-<header class="shell bar"><a href="./" class="brand">CSV Limpio</a><a href="https://diego-santacruz-portafolio.ruralgull3.chatgpt.site/#proyectos">Portafolio</a></header>
+<a class="skip" href="#herramienta">Ir a la herramienta</a>
+<header class="shell bar">
+  <a href="./" class="brand"><span class="brand-mark" aria-hidden="true"></span>CSV Limpio</a>
+  <nav aria-label="Navegación de CSV Limpio">
+    <a href="https://diego-santacruz-portafolio.ruralgull3.chatgpt.site/#proyectos">Portafolio</a>
+  </nav>
+</header>
 <main class="shell">
-  <div class="intro"><h1>Limpieza de CSV</h1><p>Revisa datos tabulares, elimina filas repetidas y descarga el archivo limpio. El procesamiento ocurre en tu navegador.</p></div>
-  <div class="layout">
+  <div class="intro">
+    <div class="intro-copy">
+      <h1>De datos crudos <span>a un CSV limpio.</span></h1>
+      <p>Elimina filas repetidas, revisa las diferencias y exporta el resultado. Tus archivos se procesan en este navegador.</p>
+    </div>
+    <div class="intro-art" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <div class="layout" id="herramienta">
     <section class="panel" aria-labelledby="source-title">
       <h2 id="source-title">Datos de origen</h2>
-      <div class="toolbar"><label class="file">Cargar archivo<input id="archivo" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values,text/plain"></label><button id="ejemplo" type="button" class="neutral">Cargar ejemplo</button></div>
+      <div class="toolbar"><label class="file">Cargar archivo<input id="archivo" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values,text/plain"></label><button id="ejemplo" type="button">Cargar ejemplo</button></div>
       <label for="entrada">Contenido CSV</label>
       <textarea id="entrada" rows="8" spellcheck="false" placeholder="Nombre,Equipo,Estado"></textarea>
       <label for="separador">Separador</label><select id="separador"><option value="auto">Detectar automáticamente</option><option value=",">Coma</option><option value=";">Punto y coma</option><option value="tab">Tabulador</option></select>
