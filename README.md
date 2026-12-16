@@ -1,5 +1,7 @@
 # CSV Limpio
 
+[Excel & CSV merge example · See the workbook checks and Python demo](examples/order-merge/)
+
 Herramienta local para revisar, limpiar y exportar tablas CSV o TSV. Puedes cargar un archivo UTF-8 o pegar directamente el contenido.
 
 [Probar la demo](https://diego-santacruz-portafolio.ruralgull3.chatgpt.site/demos/csv-limpio/)
